@@ -1,6 +1,6 @@
 # ESP32S3 — ST7789 240×240 双缓冲显示 + 板载 WS2812
 
-[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) [![No Claude](https://noclaude.spacepixel.cn/badge/s/3.svg)](https://noclaude.spacepixel.cn/s/3) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
 
 基于 **PlatformIO + Arduino 框架** 的 ESP32-S3（N16R8）工程：ST7789 SPI 屏做整屏双缓冲刷新，屏幕中央显示 `114514`，板载 WS2812 状态灯常绿。
 
